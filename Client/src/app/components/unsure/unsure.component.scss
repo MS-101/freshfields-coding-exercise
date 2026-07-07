@@ -1,0 +1,25 @@
+.error {
+  color: red;
+}
+
+.form-container {
+  max-width: 600px;
+  padding: 20px;
+  margin: 100px auto;
+  box-shadow: 0 10px 20px gray;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.result {
+  padding: 10px;
+  background-color: lightblue;
+  border: 1px solid blue;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
